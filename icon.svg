@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0d1117"/>
+  <rect x="60" y="60" width="392" height="392" rx="80" fill="#161b22"/>
+  <circle cx="256" cy="200" r="80" fill="none" stroke="#1f6feb" stroke-width="24"/>
+  <circle cx="256" cy="200" r="80" fill="none" stroke="#56d364" stroke-width="24"
+    stroke-dasharray="180 322" stroke-dashoffset="80" stroke-linecap="round"
+    transform="rotate(-90 256 200)"/>
+  <text x="256" y="210" text-anchor="middle" fill="#e6edf3"
+    font-family="-apple-system,sans-serif" font-size="52" font-weight="700">QP</text>
+  <rect x="100" y="320" width="80" height="12" rx="6" fill="#1f6feb"/>
+  <rect x="100" y="344" width="312" height="8" rx="4" fill="#21262d"/>
+  <rect x="100" y="344" width="200" height="8" rx="4" fill="#56d364"/>
+  <rect x="100" y="364" width="312" height="8" rx="4" fill="#21262d"/>
+  <rect x="100" y="364" width="140" height="8" rx="4" fill="#bc8cff"/>
+  <rect x="100" y="384" width="312" height="8" rx="4" fill="#21262d"/>
+  <rect x="100" y="384" width="240" height="8" rx="4" fill="#ffa657"/>
+</svg>
